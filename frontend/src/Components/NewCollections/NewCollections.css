@@ -1,0 +1,49 @@
+.new-collections{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 100px;
+}
+.new-collections h1{
+    color: #171717;
+    font-size: 45px;
+    font-weight: 600;
+    margin-top: 90px;
+    margin-bottom: -10px;
+}
+.new-collections hr{
+    width: 200px;
+    height: 6px;
+    border-radius: 10px;
+    background: #252525;
+}
+.collections {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); /* Responsive grid */
+    margin-top: 50px;
+    gap: 30px;
+    justify-content: center; /* Center items */
+    align-items: center;
+    max-width: 90vw; /* Restrict width to fit within the viewport */
+    margin-left: auto;
+    margin-right: auto;
+}
+
+
+.collections>* {
+    flex: 1;
+    max-width: 22%;
+    /* Ensures exactly 4 items per row */
+    min-width: 270px;
+    /* Prevents excessive shrinking */
+}
+
+.collections img {
+    width: 100%;
+    /* Ensures image scales properly */
+    height: auto;
+    /* Maintains aspect ratio */
+    object-fit: contain;
+    /* Prevents cropping */
+}
